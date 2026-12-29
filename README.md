@@ -117,7 +117,7 @@ MusicLM-Universe 是一个兼顾理论与实践的项目，它的核心并不在
 
 
 ###  核心贡献者
-- 田佳铭-[项目负责人](https://github.com/minigenepig)
+- 田佳铭-[项目负责人](https://github.com/mingenpig)
 - 王泊轩-核心贡献者
 - 林睿哲-核心贡献者
 - 刘秋杰-核心贡献者
